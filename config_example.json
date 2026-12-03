@@ -1,0 +1,24 @@
+{
+  "device_id": "6c***********nr",
+  "ip": "192.168.0.105",
+  "local_key": "xxxxxxxxxxxxxxx",
+  "version": 3.5,
+  "switches": [
+    {
+      "dp": 1,
+      "name": "socket 1"
+    },
+    {
+      "dp": 2,
+      "name": "socket 2"
+    },
+    {
+      "dp": 3,
+      "name": "socket 3"
+    },
+    {
+      "dp": 4,
+      "name": "socket 4"
+    }
+  ]
+}
