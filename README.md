@@ -1,6 +1,6 @@
 # Tuya Power Strip — Local Control
 
-Control a Tuya smart power strip (`LW546`, 新国标五位智能插排 T1-U-HL) from a PC over the
+Control a Tuya smart power strip (`LW546`, 电亿秒新国标五位智能插排 T1-U-HL) from a PC over the
 same Wi-Fi. Commands go straight to the board using Tuya's local protocol — no cloud,
 no internet, no Tuya account needed at runtime.
 
